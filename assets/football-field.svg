@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" role="img" aria-labelledby="title desc">
+  <title id="title">Football on a marked field</title><desc id="desc">A hand-drawn style brown football resting on a sage green field with yard lines.</desc>
+  <rect width="760" height="490" rx="20" fill="#e5e9dc"/>
+  <rect x="70" y="47" width="620" height="396" rx="17" fill="#426d58"/>
+  <rect x="95" y="70" width="570" height="350" rx="9" fill="#4f7b63" stroke="#d9e6d9" stroke-width="3"/>
+  <path d="M180 71v348M275 71v348M370 71v348M465 71v348M560 71v348" stroke="#d9e6d9" stroke-width="3" opacity=".82"/>
+  <path d="M95 143h570M95 216h570M95 289h570M95 361h570" stroke="#d9e6d9" stroke-width="1" opacity=".45"/>
+  <g fill="#eef3e8" font-family="sans-serif" font-weight="700" font-size="21" opacity=".88"><text x="108" y="102">20</text><text x="202" y="102">30</text><text x="297" y="102">40</text><text x="392" y="102">50</text><text x="487" y="102">40</text><text x="582" y="102">30</text><text x="625" y="102">20</text></g>
+  <g transform="translate(385 250) rotate(-28)">
+    <ellipse cx="9" cy="20" rx="156" ry="91" fill="#18372d" opacity=".22"/>
+    <ellipse cy="0" rx="155" ry="88" fill="#b95739" stroke="#833c2c" stroke-width="6"/>
+    <path d="M-125 0q125-72 250 0-125 72-250 0Z" fill="#ca704c" opacity=".55"/>
+    <path d="M-100 0h200M-43-23v46M-21-27v54M1-29v58M23-27v54M45-23v46" stroke="#f2d9b4" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-126-31q-20 31 0 62M126-31q20 31 0 62" fill="none" stroke="#f2d9b4" stroke-width="8"/>
+  </g>
+  <circle cx="632" cy="382" r="24" fill="#e6b966"/><path d="m622 382 7 7 14-16" fill="none" stroke="#244c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
